@@ -1,0 +1,4 @@
+allure-pytest==2.15.3
+pytest==9.0.3
+requests==2.33.1
+selenium==4.43.0
